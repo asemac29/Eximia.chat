@@ -1,0 +1,51 @@
+{
+  "name": "eximia-synergy-backend",
+  "version": "1.0.0",
+  "description": "Eximia Synergy is a next-generation WhatsApp-like messaging platform with real-time chat, status stories, OTP authentication, end-to-end encryption concepts, and paid boosted statuses.",
+  "main": "app.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "lint": "eslint .",
+    "test": "echo \"No tests specified yet\" && exit 0"
+  },
+  "keywords": [
+    "eximia-synergy",
+    "instant-messaging",
+    "chat-app",
+    "whatsapp-clone",
+    "socket.io",
+    "real-time-chat",
+    "otp-authentication",
+    "status-stories",
+    "nodejs",
+    "express",
+    "mongodb"
+  ],
+  "author": "Eximia Synergy Team",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.4.1",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "socket.io": "^4.7.5",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0",
+    "eslint": "^8.57.0",
+    "eslint-config-standard": "^17.1.0",
+    "eslint-plugin-import": "^2.29.1",
+    "eslint-plugin-node": "^11.1.0",
+    "eslint-plugin-promise": "^6.1.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
